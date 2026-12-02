@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skillsmith · Agent skills mined from behaviour</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <rect x="3" y="21" width="26" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M9 21 V15 H23 V21" fill="none" stroke="currentColor" stroke-width="2"/>
+      <rect x="12" y="4" width="8" height="8" rx="1" fill="#fab219" transform="rotate(45 16 8)"/>
+    </svg>
+    <div>
+      <div class="name">Skillsmith</div>
+      <div class="tag">Reads agent session logs, finds the procedures an agent keeps repeating, and writes them up as SKILL.md packages</div>
+    </div>
+  </div>
+  <div class="actions"><span id="wschip" class="chip"></span></div>
+</header>
+<main>
+  <nav class="tabs" id="tabs">
+    <button data-tab="skills" class="active">Skills</button>
+    <button data-tab="sessions">Sessions</button>
+    <button data-tab="mining">Mining</button>
+    <button data-tab="trigger">Trigger lab</button>
+    <button data-tab="import">Import</button>
+    <button data-tab="how">How it works</button>
+  </nav>
+  <div id="view"></div>
+</main>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
